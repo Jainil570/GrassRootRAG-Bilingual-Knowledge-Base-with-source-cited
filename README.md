@@ -44,7 +44,7 @@ Rather than treating every question as a text-generation task, the system can an
 
 ## Demo
 
-Explore the [demo recording and screenshots](https://github.com/Jainil570/GrassRootRAG-Bilingual-Knowledge-Base-with-source-cited#readme) through the project documentation, or browse the [UI screenshots](docs/screenshots/) and [recorded evaluation examples](evaluation/EVALUATION_EXAMPLES.md).
+Explore the [demo recording and screenshots](https://drive.google.com/drive/folders/1zdsOBzecotO1SLdw9mmomBYVea8Yga1_?usp=sharing) through the project documentation, or browse the [UI screenshots](docs/screenshots/) and [recorded evaluation examples](evaluation/EVALUATION_EXAMPLES.md).
 
 The Streamlit interface exposes answer status, response latency, retrieval rankings, validation details, source passages and the system prompt. Hindi source text and image transcriptions can also be inspected when available.
 
